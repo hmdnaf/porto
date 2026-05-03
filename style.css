@@ -1,0 +1,142 @@
+/* Mengatur ulang margin dasar agar seragam di semua browser */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Mengatur font seluruh website dan warna teks dasar */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f9f9f9;
+}
+
+/* Membungkus konten agar berada di tengah dan tidak terlalu melebar */
+.container {
+    width: 80%;
+    margin: auto;
+    overflow: hidden;
+}
+
+/* --- DESAIN HEADER & NAVIGASI --- */
+header {
+    background: #2c3e50; /* Warna biru gelap */
+    color: #fff;
+    padding: 20px 0;
+    position: sticky; /* Membuat menu tetap di atas saat digeser ke bawah */
+    top: 0;
+    z-index: 100;
+}
+
+header h1 {
+    float: left;
+}
+
+header nav {
+    float: right;
+    margin-top: 5px;
+}
+
+header nav ul {
+    list-style: none; /* Menghilangkan titik-titik pada list */
+}
+
+header nav ul li {
+    display: inline; /* Membuat menu berjajar ke samping */
+    margin-left: 20px;
+}
+
+header nav ul li a {
+    color: #fff;
+    text-decoration: none; /* Menghilangkan garis bawah pada tautan */
+    font-weight: bold;
+}
+
+/* --- DESAIN HERO SECTION (BERANDA) --- */
+#hero {
+    background: #34495e;
+    color: #fff;
+    text-align: center;
+    padding: 100px 0;
+}
+
+#hero h2 {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.highlight {
+    color: #e74c3c; /* Warna merah untuk menyorot teks */
+}
+
+/* Desain Tombol */
+.btn {
+    display: inline-block;
+    background: #e74c3c;
+    color: #fff;
+    padding: 10px 20px;
+    text-decoration: none;
+    margin-top: 20px;
+    border-radius: 5px; /* Membuat sudut tombol melengkung */
+}
+
+.btn:hover {
+    background: #c0392b; /* Warna tombol berubah saat kursor diarahkan ke atasnya */
+}
+
+/* --- DESAIN BAGIAN UMUM --- */
+section {
+    padding: 60px 0;
+    text-align: center;
+}
+
+.section-light {
+    background: #fff;
+}
+
+/* --- DESAIN GRID PROYEK --- */
+.project-grid {
+    display: flex; /* Menggunakan Flexbox untuk membagi kolom */
+    justify-content: space-between;
+    margin-top: 30px;
+    gap: 20px;
+}
+
+.project-card {
+    background: #fff;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    width: 30%; /* Setiap kartu mengambil sekitar sepertiga ruang */
+    box-shadow: 2px 2px 10px rgba(0,0,0,0.1);
+}
+
+/* --- DESAIN FOOTER (BAWAH) --- */
+footer {
+    background: #2c3e50;
+    color: #fff;
+    text-align: center;
+    padding: 30px 0;
+    margin-top: 20px;
+}
+
+/* --- DESAIN RESPONSIF UNTUK HP --- */
+@media (max-width: 768px) {
+    /* Saat dibuka di layar kecil, jadikan susunannya ke bawah, bukan ke samping */
+    header h1, header nav {
+        float: none;
+        text-align: center;
+    }
+    header nav ul li {
+        display: block;
+        margin: 10px 0;
+    }
+    .project-grid {
+        flex-direction: column; /* Mengubah arah deret proyek menjadi vertikal */
+    }
+    .project-card {
+        width: 100%; /* Membuat kartu proyek memenuhi lebar layar HP */
+    }
+}
